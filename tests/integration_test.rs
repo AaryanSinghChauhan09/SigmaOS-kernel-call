@@ -1,6 +1,6 @@
 //! Integration tests for kernel-call.
 
-use kernel_call_lib::{Component, ComponentLifecycle};
+use sigmaos_kernel_call_lib::{Component, ComponentLifecycle};
 
 #[test]
 fn component_initialises_and_runs() {

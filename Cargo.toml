@@ -1,23 +1,25 @@
 [package]
-name = "kernel_call"
+name = "sigmaos-kernel-call"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: kernel-call"
-repository = "https://github.com/AaryanSinghChauhan09/kernel-call"
+description = "Strace-inspired syscall tracer: enter/exit trace events, -e trace class/name filters, strace-style rendering"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "kernel_call_lib"
+name = "sigmaos_kernel_call_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
 [dependencies]
 thiserror = "1.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
 log = "0.4"
 
 [dev-dependencies]
