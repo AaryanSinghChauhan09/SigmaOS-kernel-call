@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-kernel-call
 - **Description:** Strace-inspired syscall tracer: enter/exit trace events, -e trace class/name filters, strace-style rendering
-- **Implementation:** Rust — 4 source file(s), ~1352 LOC
+- **Implementation:** Rust — 4 source file(s), ~1352 LOC + 1 shell script(s), ~54 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: scaffold kernel-call component (2026-12-25)
-- **Working tree:** 10 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
-- **Origin:** https://github.com/AaryanSinghChauhan09/kernel-call.git
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** syscall-tracer, trace-filter, strace-renderer
 - **Depends on:** —
 
