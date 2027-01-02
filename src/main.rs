@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! kernel-call — syscall trace replay/format CLI.
 //!
 //! Commands:
