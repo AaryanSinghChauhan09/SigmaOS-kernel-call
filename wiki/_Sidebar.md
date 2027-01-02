@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-call
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-call — Development Plan
 - [KERNEL-CALL_Wiki](KERNEL-CALL_Wiki.md) — SigmaOS-kernel-call Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-kernel-call — Regression Matrix
 - [SIGMAOS-KERNEL-CALL_Wiki](SIGMAOS-KERNEL-CALL_Wiki.md) — SigmaOS-SigmaOS-kernel-call Component Wiki
